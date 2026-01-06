@@ -1,0 +1,9 @@
+.options {
+  display: flex;
+  gap: 8px;
+}
+
+.reset {
+  background-color: #e74c3c;
+  color: white;
+}
